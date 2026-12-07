@@ -35,7 +35,7 @@ public class LockController extends AbstractWorkspaceController {
         }
     }
 
-    @RequestMapping(value = "/workspace/{workspaceId}/unlock", method = RequestMethod.POST)
+    @RequestMapping(value = "/workspace/{workspaceId}/force-unlock", method = RequestMethod.POST)
     String forceUnlockWorkspace(@PathVariable("workspaceId") long workspaceId, ModelMap model) {
         WorkspaceMetadata workspaceMetadata = workspaceComponent.getWorkspaceMetadata(workspaceId);
         if (workspaceMetadata == null) {

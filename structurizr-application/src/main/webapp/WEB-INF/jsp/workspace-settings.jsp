@@ -189,7 +189,7 @@
                 <p>
                     This workspace was locked by ${workspace.lockedUser} using ${workspace.lockedAgent} at <fmt:formatDate value="${workspace.lockedDate}" pattern="EEE dd MMM yyyy HH:mm:ss z" timeZone="${user.timeZone}" />
                 </p>
-                <form id="unlockWorkspaceForm" class="form-inline small centered" style="display: inline-block; margin-bottom: 5px" action="/workspace/${workspace.id}/unlock" method="post">
+                <form id="unlockWorkspaceForm" class="form-inline small centered" style="display: inline-block; margin-bottom: 5px" action="/workspace/${workspace.id}/force-unlock" method="post">
                     <button class="btn btn-warning small" type="submit" name="action" value="remove" title="Unlock workspace"><img src="/static/bootstrap-icons/unlock.svg" class="icon-btn" /> Unlock workspace</button>
                 </form>
             </div>

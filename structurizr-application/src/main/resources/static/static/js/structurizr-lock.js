@@ -4,8 +4,10 @@ structurizr.Lock = function(workspaceId, agent) {
 
     setTimeout(lock, interval);
 
-    $(window).on("unload", function() {
-        navigator.sendBeacon('/workspace/' + workspaceId + '/unlock?agent=' + agent);
+    $(document).on('visibilitychange', function() {
+        if (document.visibilityState === 'hidden') {
+            navigator.sendBeacon('/workspace/' + workspaceId + '/unlock?agent=' + agent);
+        }
     });
 
     function lock() {
