@@ -253,7 +253,7 @@ class ImageViewContentParserTests extends AbstractTests {
         parser.parseMermaid(context, null, tokens("mermaid", "SystemLandscape"));
         assertEquals("System Landscape View", imageView.getTitle());
         assertEquals("Description", imageView.getDescription());
-        assertEquals("https://mermaid.ink/svg/pako:eJxtkM1rwkAQxf-VYYrkEqmCUNjaQD33luLFeFizs8nifoTd1WjF_72Ja6Ffc5qB33vzeBfA2glCho3nXQvvq8oCaGX3ZTxrAkGSH3QEqbRmD_I2lR2ZcNgliVB8WAxsKizPIZKBN25FqHlHsFbUV7gd-UGRHO_4d8c8RO_29PMBwHywXAp1TMqXTDobpz2ppo0Mdk6LrHhdPg5A8YcK6oMYPM0mz2C4b5SdRtcxmHWnrNiUTsaee4KUd5s8fuWc_59wcZu8dtr5ryvlJSswBzTkDVcC2QVjS2as9l4iXq-fYuV7iw==", imageView.getContent());
+        assertEquals("https://mermaid.ink/svg/pako:eJxtkE9rwkAQxb_KMEVyiVRBKGw10J69WbwYD2t2Nlm6f8Lu2NSK373RxR7avtM8-L3HY86ATVCEAtso-w7eXmsPkI6HbJWR4-FgV-PmlJgcrKVXqZE9wdbQUOP-yo8JPln6wbWxVjzom8rEMbzT3dY-B-Zj5VKZj5xcFTp4ng5k2o4FHIJVRfWyfByB6g-VzBcJeJpNnsHJ2Bo_5dALmPWfRbXbBM2DjAR57z53_No5_3_h4qayCTbEu8t7ySssAR1FJ41CcUbuyF3fpkjLo2W8XL4BnE9uaw==", imageView.getContent());
     }
 
     @Test
