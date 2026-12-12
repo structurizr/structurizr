@@ -54,8 +54,6 @@ public class MermaidDiagramExporter extends AbstractDiagramExporter {
 
         writer.writeLine("graph " + direction);
         writer.indent();
-        writer.writeLine("linkStyle default fill:#ffffff");
-        writer.writeLine();
 
         String viewTitle = " ";
         if (includeTitle(view)) {

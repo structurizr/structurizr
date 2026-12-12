@@ -14,6 +14,10 @@
 
 - Integrates the previously standalone MCP server via the new [mcp](https://docs.structurizr.com/mcp) command.
 
+## export
+
+- Fixes https://github.com/structurizr/structurizr/issues/142 (Mermaid export: linkStyle default fill:#ffffff paints over subgraph borders).
+
 ## 2026.10.26
 
 ## local

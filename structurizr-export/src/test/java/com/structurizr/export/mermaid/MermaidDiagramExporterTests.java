@@ -35,8 +35,6 @@ public class MermaidDiagramExporterTests extends AbstractExporterTests {
         Diagram diagram = diagrams.stream().findFirst().get();
         assertEquals("""
                 graph LR
-                  linkStyle default fill:#ffffff
-                
                   subgraph diagram ["Deployment View: X - Live"]
                     style diagram fill:#ffffff,stroke:#ffffff
                 
@@ -97,8 +95,6 @@ public class MermaidDiagramExporterTests extends AbstractExporterTests {
         Diagram diagram = diagrams.stream().filter(md -> md.getKey().equals("SystemLandscape")).findFirst().get();
         assertEquals("""
                 graph TB
-                  linkStyle default fill:#ffffff
-                
                   subgraph diagram ["System Landscape View"]
                     style diagram fill:#ffffff,stroke:#ffffff
                 
@@ -135,8 +131,6 @@ public class MermaidDiagramExporterTests extends AbstractExporterTests {
         diagram = diagrams.stream().filter(md -> md.getKey().equals("Containers")).findFirst().get();
         assertEquals("""
                 graph TB
-                  linkStyle default fill:#ffffff
-                
                   subgraph diagram ["Container View: D"]
                     style diagram fill:#ffffff,stroke:#ffffff
                 
@@ -165,8 +159,6 @@ public class MermaidDiagramExporterTests extends AbstractExporterTests {
         diagram = diagrams.stream().filter(md -> md.getKey().equals("Components")).findFirst().get();
         assertEquals("""
                 graph TB
-                  linkStyle default fill:#ffffff
-                
                   subgraph diagram ["Component View: D - F"]
                     style diagram fill:#ffffff,stroke:#ffffff
                 
@@ -227,8 +219,6 @@ public class MermaidDiagramExporterTests extends AbstractExporterTests {
         Diagram diagram = diagrams.stream().filter(md -> md.getKey().equals("SystemLandscape")).findFirst().get();
         assertEquals("""
                 graph TB
-                  linkStyle default fill:#ffffff
-                
                   subgraph diagram ["System Landscape View"]
                     style diagram fill:#ffffff,stroke:#ffffff
                 
@@ -288,8 +278,6 @@ public class MermaidDiagramExporterTests extends AbstractExporterTests {
         Diagram diagram = new MermaidDiagramExporter().export(containerView);
         assertEquals("""
                 graph TB
-                  linkStyle default fill:#ffffff
-                
                   subgraph diagram ["Container View: Software System 1"]
                     style diagram fill:#ffffff,stroke:#ffffff
                 
@@ -331,8 +319,6 @@ public class MermaidDiagramExporterTests extends AbstractExporterTests {
         Diagram diagram = new MermaidDiagramExporter().export(componentView);
         assertEquals("""
                 graph TB
-                  linkStyle default fill:#ffffff
-                
                   subgraph diagram ["Component View: Software System 1 - Container 1"]
                     style diagram fill:#ffffff,stroke:#ffffff
                 
@@ -382,8 +368,6 @@ public class MermaidDiagramExporterTests extends AbstractExporterTests {
         Diagram diagram = exporter.export(view);
         assertEquals("""
                 graph TB
-                  linkStyle default fill:#ffffff
-                
                   subgraph diagram ["System Landscape View"]
                     style diagram fill:#ffffff,stroke:#ffffff
                 
@@ -416,8 +400,6 @@ public class MermaidDiagramExporterTests extends AbstractExporterTests {
         diagram = exporter.export(view);
         assertEquals("""
                 graph TB
-                  linkStyle default fill:#ffffff
-                
                   subgraph diagram ["System Landscape View"]
                     style diagram fill:#ffffff,stroke:#ffffff
                 
@@ -461,8 +443,6 @@ public class MermaidDiagramExporterTests extends AbstractExporterTests {
         Diagram diagram = new MermaidDiagramExporter().export(view);
         assertEquals("""
                 graph TB
-                  linkStyle default fill:#ffffff
-                
                   subgraph diagram ["Title"]
                     style diagram fill:#ffffff,stroke:#ffffff
                 
